@@ -1355,9 +1355,6 @@ https://rtmpcontrol.com:1936/retroplus/retroplus.stream/playlist.m3u8
 #EXTINF:-1 group-title="World TV" tvg-logo="",Yuso
 https://mryuso.porhibitum.workers.dev/master.live.m3u8
 
-#EXTINF:-1 tvg-id="epixhits.us" tvg-name="EPIX HITS HD" tvg-logo="" group-title="World TV",EPIX HITS HD
-https://gojoportaltom3u.gojosare123.workers.dev/t=eyJwb3J0YWwiOiJodHRwOi8vNGsxLm5ldzRrLmNjOjgwIiwibWFjIjoiMDA6MUE6Nzk6MDA6MDI6OTMiLCJzbiI6IjYzRDdEQzBBMTA4NkMiLCJkZXZpY2UiOiIxQTc3MzREQUM2QjM5MzJCRkZFMTA5QUNCMjY4MDU4MkExRjM0Mjg2OENCODM5OTdEQjJDREZCNUQ0ODU3MzAzIn0=/3143.m3u
-
 #EXTINF:-1 group-title="World TV" tvg-id="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_v1.png",HBO Asia
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1577,12 +1574,6 @@ https://iptv.prosto.tv/ch325/video.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh7VC0daZr0i_BQ-6l4ssfcPUNFldF60UbUnRaKqxCcA&s=10" group-title="World TV",Universal Comedy
 http://72.1.184.5:8089/play/a07i/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/7/7e/HBO_Plus_Sukiland_2021.svg/revision/latest?cb=20260115231913" group-title="World TV",HBO Plus
-http://72.1.184.5:8089/play/a07q/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOL2hUCWrUUTbWcPUwFbrlY4sSedR1Ny_fPVjw5l5ppA&s=10" group-title="World TV",HBO Xtreme
-http://72.1.184.5:8089/play/a07s/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="World TV",NBA TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1594,20 +1585,11 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/
 #KODIPROP:inputstream.adaptive.license_key=4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/qio4cutx9r/out/v1/c89ef71f801b42b7abe65c7777adc6c4/cenc.mpd
 
-#EXTINF:-1 tvg-id="" tvg-name="Kapamilya HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2f/Kapamilya_Channel_hd_flat_2022.png" group-title="World TV",Kapamilya HD
-http://103.196.177.230:80/mike/mike123/35.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="ALL TV 2" tvg-logo="https://static.wikia.nocookie.net/tv-philippines/images/e/ed/ALLTV2_Logo_2024.png" group-title="World TV",ALL TV 2
-http://103.196.177.230:80/mike/mike123/42.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="HBO" tvg-logo="https://download.logo.wine/logo/HBO_(Asia)/HBO_(Asia)-Logo.wine.png" group-title="World TV",HBO
 http://103.196.177.230:80/mike/mike123/75.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="HBO HITS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fc/HBOHits-ASIA.png" group-title="World TV",HBO HITS
 http://103.196.177.230:80/mike/mike123/76.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="KARAOKE" tvg-logo="https://png.pngtree.com/png-clipart/20211121/original/pngtree-karaoke-lable-png-and-psd-png-image_6947629.png" group-title="World TV",KARAOKE
-http://103.196.177.230:80/mike/mike123/117.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="World TV",beIN SPORTS XTRA
 http://103.196.177.230:80/bongao/bongao/5478.ts
